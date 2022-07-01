@@ -1,9 +1,5 @@
 # 類之間的關係 
 
-###### tags: `design pattern`
-
-[toc]
-
 
 ## UML 統一建模語言
 - 類
