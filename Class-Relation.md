@@ -1,6 +1,5 @@
 # 類之間的關係 
 
-
 ## UML 統一建模語言
 - 類
 	- 上面是類別名稱
@@ -9,7 +8,8 @@
 	- 下面是類別方法
 		- "+" 代表 public，"-" 代表private，"#" 代表protected，"~" 表示friend
 		- `[可見性]名稱(參數列表)[:返回類型]`
-![](https://i.imgur.com/hvIoHFB.png)
+		- ![](https://i.imgur.com/hvIoHFB.png)
+
 - 接口(Interface): 一種特殊的類，**它具有類的結構但不可被實例化，只可以被子類實現。它包含抽象操作，但不包含屬性**。它描述了類或組件對外可見的動作。在 UML 中，接口使用一個帶有名稱的小圓圈來進行表示。
 ![](https://i.imgur.com/96SHoaE.png)
 - 類圖：來顯示系統中的類、接口、協作以及它們之間的靜態結構和關係的一種靜態模型。主要用於軟體系統的結構化設計，幫助簡化軟體系統的理解，是系統分析與設計階段的產物。
@@ -31,7 +31,7 @@
 
 #### 人使用手機打電話
 ![](https://i.imgur.com/mwOmm55.png)
-```cpp=
+```c++
 #include <iostream>
 class MobilePhone
 {
@@ -60,7 +60,7 @@ int main(){
 
 ```
 #### 人使用電腦、手機打遊戲
-```python=
+```python
 class Person:
     def play(self, deivce):
     # 通過方法的參數
@@ -88,7 +88,7 @@ if __name__ == "__main__":
     # 終於能打遊戲
 ```
 #### 駕駛開車
-```cpp=
+```c++
 #include<iostream>
 class Car{
     public:
@@ -131,7 +131,7 @@ int main(){
 - 雙向的關聯可以用**兩個箭頭或者沒有箭頭的實線表示**。單向的關聯用帶一個箭頭的實現表示，箭頭從使用類指向被關聯類。也可以在關聯線的兩端標注角色名，代表兩種不同的角色。
 
 #### 老師教學生
-```cpp=
+```c++
 #include <iostream>
 #include <list>
 class Student;
@@ -208,7 +208,7 @@ int main()
 ```
 
 #### 男生與女朋友吃飯、看電影
-```python=
+```python
 #  一對一
 class Boy:
 
@@ -258,7 +258,7 @@ b.chi() # 帶著他的女朋友QWER去吃飯
 ![](https://i.imgur.com/ihWhkVr.png)
 
 #### 大學裡有很多老師
-```cpp=
+```c++
 #include<iostream>
 #include<list>
 class Teacher{
@@ -297,7 +297,7 @@ int main(){
 ```
 
 #### 車是一輛私家車，是司機財產的一部分
-```cpp=
+```c++
 #include<iostream>
 class Car{
 public:
@@ -321,7 +321,7 @@ int main(){
 }
 // 車是一輛私家車，是司機財產的一部分。則相同的代碼即表示聚合關係了
 ```
-```python=
+```python
 class School:
     def __init__(self, name):
         self.__teach_list = []
@@ -371,7 +371,7 @@ x.teaching()
 
 
 #### 頭與嘴的關係
-```cpp=
+```c++
 #include<iostream>
 #include<list>
 class Mouth{
@@ -398,7 +398,7 @@ int main(){
     
 }
 ```
-```java=
+```java
 public class Person {  
     public Head head;  
     public Body body;  
@@ -411,7 +411,7 @@ public class Person {
 ```
 
 #### 車是司機的必須有的財產，要想成為一個司機必須要先有輛車
-```cpp=
+```c++
 #include<iostream>
 class Car{
 public:
@@ -447,7 +447,7 @@ int main(){
 
 ![](https://i.imgur.com/MFzcjra.png)
 
-```cpp=
+```c++
 #include<iostream>
 #include<list>
 
@@ -499,7 +499,7 @@ int main(){
     
 ![](https://i.imgur.com/KrIcCY5.png)
 
-```cpp=
+```c++
 #include<iostream>
 class Vehicle{
 public:
